@@ -1,0 +1,321 @@
+{
+  "@@locale": "en",
+  "appTitle": "Budget Manager",
+  "navDashboard": "Home",
+  "navTransactions": "Transactions",
+  "navStatistics": "Statistics",
+  "navSettings": "Settings",
+  "currencyLabel": "IQD",
+  "compactThousand": "K",
+  "compactMillion": "M",
+  "compactBillion": "B",
+  "ok": "OK",
+  "cancel": "Cancel",
+  "save": "Save",
+  "edit": "Edit",
+  "delete": "Delete",
+  "clear": "Clear",
+  "apply": "Apply",
+  "all": "All",
+  "undo": "Undo",
+  "next": "Next",
+  "previous": "Previous",
+  "restore": "Restore",
+  "active": "Active",
+  "inactive": "Inactive",
+  "income": "Income",
+  "expense": "Expense",
+  "expenses": "Expenses",
+  "type": "Type",
+  "amount": "Amount",
+  "category": "Category",
+  "categories": "Categories",
+  "subcategory": "Subcategory",
+  "subcategories": "Subcategories",
+  "notes": "Notes",
+  "notesOptional": "Notes (optional)",
+  "dateAndTime": "Date and time",
+  "dateRange": "Date range",
+  "anyDate": "Any date",
+  "filters": "Filters",
+  "resetFilters": "Reset",
+  "source": "Source",
+  "createdAt": "Created",
+  "updatedAt": "Last updated",
+  "overallBalance": "Overall balance",
+  "balanceExplanation": "All-time income minus all-time expenses",
+  "addExpenseShort": "Expense",
+  "addIncomeShort": "Income",
+  "netResult": "Net",
+  "incomeVsExpenses": "Income vs expenses",
+  "lastSixMonths": "Last 6 months",
+  "noDataForChart": "No data to chart yet",
+  "recentTransactions": "Recent transactions",
+  "viewAll": "View all",
+  "noTransactionsYet": "No transactions yet. Add your first one!",
+  "transactions": "Transactions",
+  "addTransaction": "Add transaction",
+  "addExpense": "Add expense",
+  "addIncome": "Add income",
+  "editTransaction": "Edit transaction",
+  "transactionDetails": "Transaction details",
+  "transactionSaved": "Transaction saved",
+  "searchTransactions": "Search notes, categories, amounts",
+  "noMatchingTransactions": "No matching transactions",
+  "viewDetails": "View details",
+  "moveToTrash": "Move to Trash",
+  "movedToTrash": "Moved to Trash",
+  "inTrash": "This transaction is in the Trash",
+  "generatedFromRecurring": "Generated from a recurring income schedule",
+  "history": "History",
+  "noHistory": "No history recorded",
+  "historyCreated": "Created",
+  "historyUpdated": "Edited",
+  "historyDeleted": "Moved to Trash",
+  "historyRestored": "Restored from Trash",
+  "historyPermanentlyDeleted": "Permanently deleted",
+  "historyGenerated": "Generated automatically",
+  "trash": "Trash",
+  "trashEmpty": "The Trash is empty",
+  "trashHint": "Deleted transactions are excluded from balances and statistics. Nothing is removed permanently unless you choose to.",
+  "emptyTrash": "Empty Trash",
+  "emptyTrashTitle": "Empty the Trash?",
+  "trashEmptied": "Trash emptied",
+  "transactionRestored": "Transaction restored",
+  "deleteForever": "Delete permanently",
+  "deleteForeverTitle": "Delete permanently?",
+  "deleteForeverMessage": "This transaction will be removed for good and cannot be restored. Its history is kept.",
+  "deletedPermanently": "Deleted permanently",
+  "addCategory": "Add category",
+  "editCategory": "Edit category",
+  "noCategories": "No categories",
+  "nameArabic": "Name (Arabic)",
+  "nameEnglish": "Name (English)",
+  "icon": "Icon",
+  "color": "Color",
+  "inactiveCategoryHint": "Inactive categories are hidden when adding new transactions but keep their existing records.",
+  "categorySaved": "Category saved",
+  "addSubcategory": "Add subcategory",
+  "editSubcategory": "Edit subcategory",
+  "noSubcategories": "No subcategories (they are optional)",
+  "deleteCategory": "Delete category",
+  "deleteCategoryTitle": "Delete category?",
+  "deleteCategoryMessage": "A category that has transactions or schedules cannot be deleted; deactivate it instead.",
+  "deleteSubcategoryTitle": "Delete subcategory?",
+  "deleteSubcategoryMessage": "A subcategory that is used by transactions cannot be deleted; deactivate it instead.",
+  "statistics": "Statistics",
+  "periodDay": "Day",
+  "periodWeek": "Week",
+  "periodMonth": "Month",
+  "periodYear": "Year",
+  "periodCustom": "Custom",
+  "transactionType": "Transaction type",
+  "totalIncome": "Total income",
+  "totalExpenses": "Total expenses",
+  "netBalance": "Net balance",
+  "incomeDistribution": "Income by category",
+  "expenseDistribution": "Expenses by category",
+  "otherCategories": "Other categories",
+  "highestSpendingCategories": "Highest spending categories",
+  "activitySummary": "Activity summary",
+  "transactionsRecorded": "Transactions recorded",
+  "incomeTransactions": "Income transactions",
+  "expenseTransactions": "Expense transactions",
+  "averageDailyExpense": "Average daily expense",
+  "largestExpense": "Largest expense",
+  "largestIncome": "Largest income",
+  "noDataForPeriod": "No transactions match this period and filters",
+  "underlyingTransactions": "Underlying transactions",
+  "recurringIncome": "Recurring income",
+  "addSchedule": "Add schedule",
+  "editSchedule": "Edit schedule",
+  "noSchedules": "No recurring income schedules yet",
+  "frequency": "Frequency",
+  "freqDaily": "Daily",
+  "freqWeekly": "Weekly",
+  "freqMonthly": "Monthly",
+  "freqYearly": "Yearly",
+  "startDate": "Start date",
+  "endDateOptional": "End date (optional)",
+  "noEndDate": "No end date",
+  "startsOn": "Starts",
+  "endsOn": "Ends",
+  "nextOccurrence": "Next",
+  "lastGenerated": "Last generated",
+  "statusActive": "Active",
+  "statusPaused": "Paused",
+  "statusCancelled": "Cancelled",
+  "statusEnded": "Ended",
+  "pause": "Pause",
+  "resume": "Resume",
+  "cancelSchedule": "Cancel schedule",
+  "cancelScheduleTitle": "Cancel this schedule?",
+  "cancelScheduleMessage": "No more income will be generated. Transactions already generated are kept.",
+  "scheduleSaved": "Schedule saved",
+  "editScheduleHint": "Editing a schedule never changes transactions that were already generated.",
+  "settings": "Settings",
+  "appearance": "Appearance",
+  "language": "Language",
+  "languageArabic": "العربية",
+  "languageEnglish": "English",
+  "theme": "Theme",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeSystem": "System",
+  "manage": "Manage",
+  "data": "Data",
+  "backup": "Back up data",
+  "backupSubtitle": "Save all your data to a file you can move to another device",
+  "backupDialogTitle": "Save backup file",
+  "backupSaved": "Backup saved",
+  "backupCancelled": "Backup cancelled",
+  "restoreSubtitle": "Restore your data from a backup file",
+  "restoreConfirmTitle": "Replace all current data?",
+  "backupContains": "The backup contains:",
+  "backupCurrentFirst": "Back up current data first",
+  "replaceData": "Replace data",
+  "restoreDone": "Your data was restored successfully.",
+  "restoreFailed": "Restore failed",
+  "dataUnchanged": "Your existing data was not changed.",
+  "about": "About",
+  "aboutApp": "About the app",
+  "aboutSubtitle": "Private, offline personal finance",
+  "aboutDescription": "Budget Manager keeps all your financial data on this device. It works fully offline and never sends your data anywhere.",
+  "version": "Version",
+  "errAmountInvalid": "Enter an amount greater than zero",
+  "errCategoryRequired": "Please choose a category",
+  "errCategoryTypeMismatch": "The category does not match the transaction type",
+  "errSubcategoryMismatch": "The subcategory does not belong to this category",
+  "errTransactionNotFound": "Transaction not found",
+  "errAlreadyInTrash": "The transaction is already in the Trash",
+  "errNotInTrash": "The transaction is not in the Trash",
+  "errCategoryInUse": "This category is used by existing records and cannot be deleted. Deactivate it instead.",
+  "errSubcategoryInUse": "This subcategory is used by existing records and cannot be deleted. Deactivate it instead.",
+  "errNameRequired": "Both Arabic and English names are required",
+  "errScheduleNotFound": "Schedule not found",
+  "errScheduleCancelled": "A cancelled schedule cannot be changed",
+  "errScheduleInvalidDates": "The end date cannot be before the start date",
+  "errBackupInvalidFile": "This is not a valid backup file",
+  "errBackupUnsupportedVersion": "This backup was made by a newer, unsupported version",
+  "errBackupChecksum": "The backup file is damaged or was modified (integrity check failed)",
+  "errBackupInvalidData": "The backup contains inconsistent data",
+  "errUnexpected": "Something went wrong. Please try again.",
+  "thisMonthTitle": "This month · {month}",
+  "@thisMonthTitle": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "transactionCount": "{count} transactions",
+  "@transactionCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewTransactions": "View {count} transactions",
+  "@viewTransactions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "subcategoryCount": "{count} subcategories",
+  "@subcategoryCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deletedOn": "Deleted {date}",
+  "@deletedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "emptyTrashMessage": "{count} transactions will be permanently deleted. This cannot be undone.",
+  "@emptyTrashMessage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changeLine": "{label}: {before} → {after}",
+  "@changeLine": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduleSavedGenerated": "Schedule saved. {count} due income transactions were added.",
+  "@scheduleSavedGenerated": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "restoreWarning": "This will permanently replace ALL data currently in the app ({current} transactions) with the contents of the backup. This cannot be undone.",
+  "@restoreWarning": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      }
+    }
+  },
+  "backupDate": "Created: {date}",
+  "@backupDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "backupTransactions": "Transactions: {count}",
+  "@backupTransactions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupTrash": "In Trash: {count}",
+  "@backupTrash": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupCategories": "Categories: {count}",
+  "@backupCategories": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupSchedules": "Recurring schedules: {count}",
+  "@backupSchedules": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}
