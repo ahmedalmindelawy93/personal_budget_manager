@@ -8,6 +8,7 @@ import '../../core/error_text.dart';
 import '../../core/format.dart';
 import '../../data/database/app_database.dart';
 import '../../data/repositories/transaction_repository.dart';
+import '../../models/tx_view.dart';
 import '../../providers/providers.dart';
 import '../../widgets/amount_keypad.dart';
 import '../../widgets/category_picker.dart';
