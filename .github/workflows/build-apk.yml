@@ -41,6 +41,7 @@ jobs:
             cp -r "$RUNNER_TEMP/scaffold/android" ./android
           fi
           sed -i 's/android:label="[^"]*"/android:label="Budget Manager"/' android/app/src/main/AndroidManifest.xml
+          python3 tool/raise_android_compile_sdk.py android
           grep -n 'android:label' android/app/src/main/AndroidManifest.xml
 
       - name: Install SQLite (needed by Drift tests)
