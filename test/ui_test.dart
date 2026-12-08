@@ -138,7 +138,8 @@ void main() {
       await tap('000');
       await tap('+');
       await tap('2');
-      await tap('500');
+      await tap('5');
+      await tap('00');
       expect(find.text('expr:5000+2500'), findsOneWidget);
       await tap('=');
       expect(find.text('expr:7500'), findsOneWidget);
@@ -190,8 +191,10 @@ void main() {
         // Only expense categories are offered, and the subcategory appears after choosing one.
         expect(find.text(lang == 'ar' ? 'الطعام' : 'Food'), findsOneWidget);
         expect(find.text(lang == 'ar' ? 'الراتب' : 'Salary'), findsNothing);
+        await tester.ensureVisible(find.text(lang == 'ar' ? 'الطعام' : 'Food'));
         await tester.tap(find.text(lang == 'ar' ? 'الطعام' : 'Food'));
-        await tester.pump();
+        // The subcategory stream emits on the frame after the picker first subscribes.
+        await tester.pumpAndSettle();
         expect(find.text(lang == 'ar' ? 'مواد غذائية' : 'Groceries'), findsOneWidget);
       });
     }
